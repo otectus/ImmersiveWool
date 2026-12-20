@@ -1,0 +1,80 @@
+{
+  "station.water_slosh": {
+    "subtitle": "subtitles.immersive_wool.station.water_slosh",
+    "sounds": [
+      "immersive_wool:station/water_slosh"
+    ]
+  },
+  "station.fiber_rustle": {
+    "subtitle": "subtitles.immersive_wool.station.fiber_rustle",
+    "sounds": [
+      "immersive_wool:station/fiber_rustle"
+    ]
+  },
+  "station.wood_click": {
+    "subtitle": "subtitles.immersive_wool.station.wood_click",
+    "sounds": [
+      "immersive_wool:station/wood_click"
+    ]
+  },
+  "station.wheel_whir": {
+    "subtitle": "subtitles.immersive_wool.station.wheel_whir",
+    "sounds": [
+      "immersive_wool:station/wheel_whir"
+    ]
+  },
+  "station.shuttle_pass": {
+    "subtitle": "subtitles.immersive_wool.station.shuttle_pass",
+    "sounds": [
+      "immersive_wool:station/shuttle_pass"
+    ]
+  },
+  "station.beater_pack": {
+    "subtitle": "subtitles.immersive_wool.station.beater_pack",
+    "sounds": [
+      "immersive_wool:station/beater_pack"
+    ]
+  },
+  "station.finished": {
+    "subtitle": "subtitles.immersive_wool.station.finished",
+    "sounds": [
+      "immersive_wool:station/finished"
+    ]
+  },
+  "station.carder_rasp": {
+    "subtitle": "subtitles.immersive_wool.station.carder_rasp",
+    "sounds": [
+      "immersive_wool:station/carder_rasp"
+    ]
+  },
+  "station.wheel_loop": {
+    "subtitle": "subtitles.immersive_wool.station.wheel_loop",
+    "sounds": [
+      "immersive_wool:station/wheel_loop"
+    ]
+  },
+  "station.cloth_fold": {
+    "subtitle": "subtitles.immersive_wool.station.cloth_fold",
+    "sounds": [
+      "immersive_wool:station/cloth_fold"
+    ]
+  },
+  "station.book_page": {
+    "subtitle": "subtitles.immersive_wool.station.book_page",
+    "sounds": [
+      "immersive_wool:station/book_page"
+    ]
+  },
+  "station.water_drip": {
+    "subtitle": "subtitles.immersive_wool.station.water_drip",
+    "sounds": [
+      "immersive_wool:station/water_drip"
+    ]
+  },
+  "station.shear_snip": {
+    "subtitle": "subtitles.immersive_wool.station.shear_snip",
+    "sounds": [
+      "immersive_wool:station/shear_snip"
+    ]
+  }
+}

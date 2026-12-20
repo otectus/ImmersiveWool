@@ -1,0 +1,9 @@
+{
+  "type": "immersive_wool:unraveling",
+  "ingredient": {"item": "minecraft:cobweb"},
+  "input_count": 1,
+  "result": {"item": "minecraft:string", "count": 1},
+  "tool": {"tag": "immersive_wool:carding_tools"},
+  "duration_ticks": 80,
+  "max_batch_units": 16
+}

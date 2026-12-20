@@ -1,0 +1,35 @@
+{
+  "parent": "immersive_wool:root",
+  "display": {
+    "icon": {
+      "item": "immersive_wool:woolworkers_notes"
+    },
+    "title": {
+      "translate": "advancements.immersive_wool.notes.title"
+    },
+    "description": {
+      "translate": "advancements.immersive_wool.notes.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "started": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "immersive_wool:grants_notes"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "loot": [
+      "immersive_wool:grants/woolworkers_notes"
+    ]
+  }
+}

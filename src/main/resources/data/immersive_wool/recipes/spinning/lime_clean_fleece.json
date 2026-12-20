@@ -1,0 +1,17 @@
+{
+  "type": "immersive_wool:spinning",
+  "ingredient": {
+    "item": "immersive_wool:lime_clean_fleece"
+  },
+  "input_count": 1,
+  "result": {
+    "item": "immersive_wool:lime_yarn",
+    "count": 4
+  },
+  "tool": {
+    "tag": "immersive_wool:carding_tools"
+  },
+  "profile": "immersive_wool:default_spinning",
+  "result_grade_policy": "spinning_grade",
+  "max_batch_units": 16
+}

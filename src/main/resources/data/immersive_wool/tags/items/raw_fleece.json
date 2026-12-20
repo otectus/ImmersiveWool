@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "immersive_wool:white_raw_fleece",
+    "immersive_wool:orange_raw_fleece",
+    "immersive_wool:magenta_raw_fleece",
+    "immersive_wool:light_blue_raw_fleece",
+    "immersive_wool:yellow_raw_fleece",
+    "immersive_wool:lime_raw_fleece",
+    "immersive_wool:pink_raw_fleece",
+    "immersive_wool:gray_raw_fleece",
+    "immersive_wool:light_gray_raw_fleece",
+    "immersive_wool:cyan_raw_fleece",
+    "immersive_wool:purple_raw_fleece",
+    "immersive_wool:blue_raw_fleece",
+    "immersive_wool:brown_raw_fleece",
+    "immersive_wool:green_raw_fleece",
+    "immersive_wool:red_raw_fleece",
+    "immersive_wool:black_raw_fleece"
+  ]
+}

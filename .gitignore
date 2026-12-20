@@ -1,0 +1,14 @@
+.gradle/
+build/
+run/
+run-server/
+run-gametest*/
+run-data/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+logs/
+*.log
+__pycache__/

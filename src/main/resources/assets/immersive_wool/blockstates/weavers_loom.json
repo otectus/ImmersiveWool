@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "immersive_wool:block/weavers_loom"
+    },
+    "facing=east": {
+      "model": "immersive_wool:block/weavers_loom",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "immersive_wool:block/weavers_loom",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "immersive_wool:block/weavers_loom",
+      "y": 270
+    }
+  }
+}

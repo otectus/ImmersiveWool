@@ -1,0 +1,26 @@
+{
+  "parent": "immersive_wool:dried",
+  "display": {
+    "icon": {
+      "item": "immersive_wool:white_yarn"
+    },
+    "title": {
+      "translate": "advancements.immersive_wool.spun.title"
+    },
+    "description": {
+      "translate": "advancements.immersive_wool.spun.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "spin": {
+      "trigger": "immersive_wool:milestone",
+      "conditions": {
+        "milestone": "spin"
+      }
+    }
+  }
+}

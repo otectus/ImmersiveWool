@@ -1,0 +1,63 @@
+{
+  "type": "immersive_wool:unraveling",
+  "ingredient": [
+    {
+      "item": "minecraft:white_carpet"
+    },
+    {
+      "item": "minecraft:orange_carpet"
+    },
+    {
+      "item": "minecraft:magenta_carpet"
+    },
+    {
+      "item": "minecraft:light_blue_carpet"
+    },
+    {
+      "item": "minecraft:yellow_carpet"
+    },
+    {
+      "item": "minecraft:lime_carpet"
+    },
+    {
+      "item": "minecraft:pink_carpet"
+    },
+    {
+      "item": "minecraft:gray_carpet"
+    },
+    {
+      "item": "minecraft:light_gray_carpet"
+    },
+    {
+      "item": "minecraft:cyan_carpet"
+    },
+    {
+      "item": "minecraft:purple_carpet"
+    },
+    {
+      "item": "minecraft:blue_carpet"
+    },
+    {
+      "item": "minecraft:brown_carpet"
+    },
+    {
+      "item": "minecraft:green_carpet"
+    },
+    {
+      "item": "minecraft:red_carpet"
+    },
+    {
+      "item": "minecraft:black_carpet"
+    }
+  ],
+  "input_count": 3,
+  "result": {
+    "item": "minecraft:string",
+    "count": 1
+  },
+  "tool": {
+    "tag": "immersive_wool:carding_tools"
+  },
+  "duration_ticks": 120,
+  "max_batch_units": 16
+}

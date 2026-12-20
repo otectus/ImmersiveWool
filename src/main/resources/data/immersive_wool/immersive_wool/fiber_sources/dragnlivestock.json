@@ -1,0 +1,55 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "dragnlivestock"
+    }
+  ],
+  "entities": [
+    "dragnlivestock:o_sheep",
+    "dragnlivestock:o_llama",
+    "dragnlivestock:o_goat",
+    "dragnlivestock:farm_goat"
+  ],
+  "priority": 10,
+  "drops": {
+    "dragnlivestock:white_wool_staple": "white",
+    "dragnlivestock:orange_wool_staple": "orange",
+    "dragnlivestock:magenta_wool_staple": "magenta",
+    "dragnlivestock:light_blue_wool_staple": "light_blue",
+    "dragnlivestock:yellow_wool_staple": "yellow",
+    "dragnlivestock:lime_wool_staple": "lime",
+    "dragnlivestock:pink_wool_staple": "pink",
+    "dragnlivestock:gray_wool_staple": "gray",
+    "dragnlivestock:light_gray_wool_staple": "light_gray",
+    "dragnlivestock:cyan_wool_staple": "cyan",
+    "dragnlivestock:purple_wool_staple": "purple",
+    "dragnlivestock:blue_wool_staple": "blue",
+    "dragnlivestock:brown_wool_staple": "brown",
+    "dragnlivestock:green_wool_staple": "green",
+    "dragnlivestock:red_wool_staple": "red",
+    "dragnlivestock:black_wool_staple": "black",
+    "minecraft:white_wool": "white",
+    "minecraft:orange_wool": "orange",
+    "minecraft:magenta_wool": "magenta",
+    "minecraft:light_blue_wool": "light_blue",
+    "minecraft:yellow_wool": "yellow",
+    "minecraft:lime_wool": "lime",
+    "minecraft:pink_wool": "pink",
+    "minecraft:gray_wool": "gray",
+    "minecraft:light_gray_wool": "light_gray",
+    "minecraft:cyan_wool": "cyan",
+    "minecraft:purple_wool": "purple",
+    "minecraft:blue_wool": "blue",
+    "minecraft:brown_wool": "brown",
+    "minecraft:green_wool": "green",
+    "minecraft:red_wool": "red",
+    "minecraft:black_wool": "black"
+  },
+  "color_resolver": "drop_item",
+  "result_stage": "raw",
+  "harvest_paths": [
+    "native_shear",
+    "death_loot"
+  ]
+}

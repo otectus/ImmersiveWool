@@ -1,0 +1,314 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "immersive_wool:block/station_wood",
+    "wood": "immersive_wool:block/station_wood",
+    "dark": "immersive_wool:block/station_wood_dark",
+    "stave": "immersive_wool:block/tub_stave"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        1.5,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stave"
+        },
+        "south": {
+          "texture": "#stave"
+        },
+        "east": {
+          "texture": "#stave"
+        },
+        "west": {
+          "texture": "#stave"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      },
+      "name": "bottom"
+    },
+    {
+      "from": [
+        1,
+        1.5,
+        1
+      ],
+      "to": [
+        15,
+        9,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stave"
+        },
+        "south": {
+          "texture": "#stave"
+        },
+        "east": {
+          "texture": "#stave"
+        },
+        "west": {
+          "texture": "#stave"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      },
+      "name": "wall_north"
+    },
+    {
+      "from": [
+        1,
+        1.5,
+        14
+      ],
+      "to": [
+        15,
+        9,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stave"
+        },
+        "south": {
+          "texture": "#stave"
+        },
+        "east": {
+          "texture": "#stave"
+        },
+        "west": {
+          "texture": "#stave"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      },
+      "name": "wall_south"
+    },
+    {
+      "from": [
+        1,
+        1.5,
+        2
+      ],
+      "to": [
+        2,
+        9,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stave"
+        },
+        "south": {
+          "texture": "#stave"
+        },
+        "east": {
+          "texture": "#stave"
+        },
+        "west": {
+          "texture": "#stave"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      },
+      "name": "wall_west"
+    },
+    {
+      "from": [
+        14,
+        1.5,
+        2
+      ],
+      "to": [
+        15,
+        9,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stave"
+        },
+        "south": {
+          "texture": "#stave"
+        },
+        "east": {
+          "texture": "#stave"
+        },
+        "west": {
+          "texture": "#stave"
+        },
+        "up": {
+          "texture": "#wood"
+        },
+        "down": {
+          "texture": "#wood"
+        }
+      },
+      "name": "wall_east"
+    },
+    {
+      "from": [
+        0,
+        6,
+        6.5
+      ],
+      "to": [
+        1,
+        8,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#dark"
+        },
+        "south": {
+          "texture": "#dark"
+        },
+        "east": {
+          "texture": "#dark"
+        },
+        "west": {
+          "texture": "#dark"
+        },
+        "up": {
+          "texture": "#dark"
+        },
+        "down": {
+          "texture": "#dark"
+        }
+      },
+      "name": "handle_west"
+    },
+    {
+      "from": [
+        15,
+        6,
+        6.5
+      ],
+      "to": [
+        16,
+        8,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#dark"
+        },
+        "south": {
+          "texture": "#dark"
+        },
+        "east": {
+          "texture": "#dark"
+        },
+        "west": {
+          "texture": "#dark"
+        },
+        "up": {
+          "texture": "#dark"
+        },
+        "down": {
+          "texture": "#dark"
+        }
+      },
+      "name": "handle_east"
+    },
+    {
+      "from": [
+        3,
+        1.5,
+        2.2
+      ],
+      "to": [
+        7,
+        10.5,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#wood"
+        },
+        "south": {
+          "texture": "#wood"
+        },
+        "east": {
+          "texture": "#wood"
+        },
+        "west": {
+          "texture": "#wood"
+        },
+        "up": {
+          "texture": "#dark"
+        },
+        "down": {
+          "texture": "#dark"
+        }
+      },
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          5,
+          1.5,
+          2.2
+        ]
+      },
+      "name": "washboard"
+    },
+    {
+      "from": [0.5, 8.4, 0.5], "to": [15.5, 9.6, 2.3],
+      "faces": {"north": {"texture": "#stave"}, "south": {"texture": "#dark"}, "east": {"texture": "#dark"}, "west": {"texture": "#dark"}, "up": {"texture": "#wood"}, "down": {"texture": "#dark"}},
+      "name": "rim_north"
+    },
+    {
+      "from": [0.5, 8.4, 13.7], "to": [15.5, 9.6, 15.5],
+      "faces": {"north": {"texture": "#dark"}, "south": {"texture": "#stave"}, "east": {"texture": "#dark"}, "west": {"texture": "#dark"}, "up": {"texture": "#wood"}, "down": {"texture": "#dark"}},
+      "name": "rim_south"
+    },
+    {
+      "from": [0.5, 8.4, 2.3], "to": [2.3, 9.6, 13.7],
+      "faces": {"north": {"texture": "#dark"}, "south": {"texture": "#dark"}, "east": {"texture": "#dark"}, "west": {"texture": "#stave"}, "up": {"texture": "#wood"}, "down": {"texture": "#dark"}},
+      "name": "rim_west"
+    },
+    {
+      "from": [13.7, 8.4, 2.3], "to": [15.5, 9.6, 13.7],
+      "faces": {"north": {"texture": "#dark"}, "south": {"texture": "#dark"}, "east": {"texture": "#stave"}, "west": {"texture": "#dark"}, "up": {"texture": "#wood"}, "down": {"texture": "#dark"}},
+      "name": "rim_east"
+    },
+    {
+      "from": [12.8, 9.6, 0.9], "to": [15.2, 10.9, 3.3],
+      "faces": {"north": {"texture": "#dark"}, "south": {"texture": "#dark"}, "east": {"texture": "#dark"}, "west": {"texture": "#dark"}, "up": {"texture": "#wood"}, "down": {"texture": "#dark"}},
+      "name": "dye_cup"
+    },
+    {
+      "from": [0.9, 9.6, 0.9], "to": [3.9, 10.2, 3.5],
+      "faces": {"north": {"texture": "#dark"}, "south": {"texture": "#dark"}, "east": {"texture": "#wood"}, "west": {"texture": "#dark"}, "up": {"texture": "#wood"}, "down": {"texture": "#dark"}},
+      "name": "drain_perch"
+    }
+  ]
+}

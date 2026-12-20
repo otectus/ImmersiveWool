@@ -1,0 +1,15 @@
+{
+  "count_in_ticks": 40,
+  "resume_count_in_ticks": 30,
+  "rows": 6,
+  "row_ticks": 40,
+  "finish_ticks": 40,
+  "shuttle_open": 3,
+  "shuttle_ideal": 11,
+  "shuttle_close": 20,
+  "pack_open": 21,
+  "pack_ideal": 30,
+  "pack_close": 38,
+  "perfect_half_width": 3,
+  "ideal_jitter": 2
+}

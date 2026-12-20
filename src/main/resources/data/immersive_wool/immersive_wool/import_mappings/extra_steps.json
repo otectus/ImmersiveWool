@@ -1,0 +1,19 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "extra_steps"
+    }
+  ],
+  "mod": "extra_steps",
+  "adapter_version": 1,
+  "color_policy": "extra_steps_nbt",
+  "recognized_metadata": ["color", "fillFactor", "colorList0", "colorList1", "colorList2", "colorCount0", "colorCount1", "colorCount2"],
+  "entries": [
+    {"item": "extra_steps:raw_wool", "stage": "raw", "ratio": 1, "operation": "direct"},
+    {"item": "extra_steps:crumbled_wool", "stage": "raw", "ratio": 1, "operation": "sorting"},
+    {"item": "extra_steps:wet_wool", "stage": "wet", "ratio": 1, "operation": "direct"},
+    {"item": "extra_steps:fibered_wool", "stage": "clean", "ratio": 1, "operation": "direct"},
+    {"item": "extra_steps:brushed_wool", "stage": "clean", "ratio": 1, "operation": "direct"}
+  ]
+}

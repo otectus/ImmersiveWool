@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "immersive_wool:block/wash_tub"
+    },
+    "facing=east": {
+      "model": "immersive_wool:block/wash_tub",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "immersive_wool:block/wash_tub",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "immersive_wool:block/wash_tub",
+      "y": 270
+    }
+  }
+}

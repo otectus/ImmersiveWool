@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.otectus.immersivewool.mixin",
+  "plugin": "com.otectus.immersivewool.mixin.ImmersiveWoolMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "immersive_wool.refmap.json",
+  "mixins": [
+    "SheepMixin",
+    "compat.dragnlivestock.FarmGoatMixin",
+    "compat.dragnlivestock.OGoatMixin",
+    "compat.dragnlivestock.OLlamaMixin",
+    "compat.dragnlivestock.OSheepMixin"
+  ],
+  "client": [
+    "client.CameraMixin",
+    "client.GameRendererMixin",
+    "client.HumanoidModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

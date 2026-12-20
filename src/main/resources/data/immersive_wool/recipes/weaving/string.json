@@ -1,0 +1,17 @@
+{
+  "type": "immersive_wool:weaving",
+  "ingredient": {
+    "item": "minecraft:string"
+  },
+  "input_count": 4,
+  "result": {
+    "item": "minecraft:white_wool",
+    "count": 1
+  },
+  "tool": {
+    "tag": "immersive_wool:weaving_tools"
+  },
+  "yield_policy": "fixed",
+  "duration_ticks": 120,
+  "max_batch_units": 16
+}

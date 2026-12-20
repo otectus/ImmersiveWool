@@ -1,0 +1,12 @@
+{
+  "type": "immersive_wool:fleece_from_sources",
+  "conditions": [
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type": "#immersive_wool:fiber_source_candidates"
+      }
+    }
+  ]
+}

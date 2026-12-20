@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "immersive_wool:item/yarn",
+    "layer1": "immersive_wool:item/yarn_overlay"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "immersive_wool:dyeing",
+  "ingredient": [
+    {"item": "immersive_wool:white_clean_fleece"},
+    {"item": "immersive_wool:light_gray_clean_fleece"}
+  ],
+  "input_count": 1,
+  "dye": {"item": "minecraft:lapis_lazuli"},
+  "result": {"item": "immersive_wool:blue_clean_fleece", "count": 1},
+  "water_mb_per_unit": 125,
+  "duration_ticks": 120,
+  "units_per_dye": 8,
+  "max_batch_units": 16
+}

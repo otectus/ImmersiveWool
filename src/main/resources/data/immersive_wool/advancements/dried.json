@@ -1,0 +1,30 @@
+{
+  "parent": "immersive_wool:washed",
+  "display": {
+    "icon": {
+      "item": "immersive_wool:white_clean_fleece"
+    },
+    "title": {
+      "translate": "advancements.immersive_wool.dried.title"
+    },
+    "description": {
+      "translate": "advancements.immersive_wool.dried.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "clean": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "immersive_wool:clean_fleece"
+          }
+        ]
+      }
+    }
+  }
+}

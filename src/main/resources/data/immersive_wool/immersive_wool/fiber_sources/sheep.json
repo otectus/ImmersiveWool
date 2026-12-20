@@ -1,0 +1,31 @@
+{
+  "entities": [
+    "minecraft:sheep"
+  ],
+  "priority": 0,
+  "drops": {
+    "minecraft:white_wool": "white",
+    "minecraft:orange_wool": "orange",
+    "minecraft:magenta_wool": "magenta",
+    "minecraft:light_blue_wool": "light_blue",
+    "minecraft:yellow_wool": "yellow",
+    "minecraft:lime_wool": "lime",
+    "minecraft:pink_wool": "pink",
+    "minecraft:gray_wool": "gray",
+    "minecraft:light_gray_wool": "light_gray",
+    "minecraft:cyan_wool": "cyan",
+    "minecraft:purple_wool": "purple",
+    "minecraft:blue_wool": "blue",
+    "minecraft:brown_wool": "brown",
+    "minecraft:green_wool": "green",
+    "minecraft:red_wool": "red",
+    "minecraft:black_wool": "black"
+  },
+  "color_resolver": "drop_item",
+  "result_stage": "raw",
+  "harvest_paths": [
+    "forge_shear",
+    "native_shear",
+    "death_loot"
+  ]
+}

@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="${mod_license}"
+
+[[mods]]
+modId="immersive_wool_smoketest"
+version="${mod_version}"
+displayName="Immersive Wool Smoke Test Agent"
+authors="Otectus"
+description='''
+Test-only agent. Inert unless -Dimmersive_wool.smoketest.output is set. Never ship this.
+'''
+
+[[dependencies.immersive_wool_smoketest]]
+    modId="immersive_wool"
+    mandatory=true
+    versionRange="[${mod_version},)"
+    ordering="AFTER"
+    side="BOTH"

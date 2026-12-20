@@ -1,0 +1,13 @@
+{
+  "type": "immersive_wool:drying",
+  "ingredient": {
+    "item": "immersive_wool:lime_wet_fleece"
+  },
+  "input_count": 1,
+  "result": {
+    "item": "immersive_wool:lime_clean_fleece",
+    "count": 1
+  },
+  "work_ticks": 600,
+  "max_batch_units": 16
+}

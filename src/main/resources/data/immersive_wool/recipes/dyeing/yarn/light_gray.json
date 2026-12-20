@@ -1,0 +1,66 @@
+{
+  "type": "immersive_wool:dyeing",
+  "ingredient": [
+    {
+      "item": "immersive_wool:white_yarn"
+    },
+    {
+      "item": "immersive_wool:orange_yarn"
+    },
+    {
+      "item": "immersive_wool:magenta_yarn"
+    },
+    {
+      "item": "immersive_wool:light_blue_yarn"
+    },
+    {
+      "item": "immersive_wool:yellow_yarn"
+    },
+    {
+      "item": "immersive_wool:lime_yarn"
+    },
+    {
+      "item": "immersive_wool:pink_yarn"
+    },
+    {
+      "item": "immersive_wool:gray_yarn"
+    },
+    {
+      "item": "immersive_wool:light_gray_yarn"
+    },
+    {
+      "item": "immersive_wool:cyan_yarn"
+    },
+    {
+      "item": "immersive_wool:purple_yarn"
+    },
+    {
+      "item": "immersive_wool:blue_yarn"
+    },
+    {
+      "item": "immersive_wool:brown_yarn"
+    },
+    {
+      "item": "immersive_wool:green_yarn"
+    },
+    {
+      "item": "immersive_wool:red_yarn"
+    },
+    {
+      "item": "immersive_wool:black_yarn"
+    }
+  ],
+  "input_count": 4,
+  "dye": {
+    "tag": "forge:dyes/light_gray"
+  },
+  "result": {
+    "item": "immersive_wool:light_gray_yarn",
+    "count": 4
+  },
+  "water_mb_per_unit": 125,
+  "duration_ticks": 120,
+  "units_per_dye": 8,
+  "max_batch_units": 16,
+  "preserve_grade": true
+}

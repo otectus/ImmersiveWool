@@ -1,0 +1,38 @@
+{
+  "parent": "immersive_wool:root",
+  "display": {
+    "icon": {
+      "item": "immersive_wool:white_wet_fleece"
+    },
+    "title": {
+      "translate": "advancements.immersive_wool.washed.title"
+    },
+    "description": {
+      "translate": "advancements.immersive_wool.washed.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "direct": {
+      "trigger": "immersive_wool:milestone",
+      "conditions": {
+        "milestone": "direct_wash"
+      }
+    },
+    "tub": {
+      "trigger": "immersive_wool:milestone",
+      "conditions": {
+        "milestone": "tub_wash"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "direct",
+      "tub"
+    ]
+  ]
+}

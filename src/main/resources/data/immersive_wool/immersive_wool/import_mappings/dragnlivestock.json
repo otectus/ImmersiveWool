@@ -1,0 +1,30 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "dragnlivestock"
+    }
+  ],
+  "mod": "dragnlivestock",
+  "adapter_version": 1,
+  "color_policy": "entry_color",
+  "recognized_metadata": [],
+  "entries": [
+    {"item": "dragnlivestock:white_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "white"},
+    {"item": "dragnlivestock:orange_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "orange"},
+    {"item": "dragnlivestock:magenta_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "magenta"},
+    {"item": "dragnlivestock:light_blue_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "light_blue"},
+    {"item": "dragnlivestock:yellow_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "yellow"},
+    {"item": "dragnlivestock:lime_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "lime"},
+    {"item": "dragnlivestock:pink_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "pink"},
+    {"item": "dragnlivestock:gray_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "gray"},
+    {"item": "dragnlivestock:light_gray_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "light_gray"},
+    {"item": "dragnlivestock:cyan_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "cyan"},
+    {"item": "dragnlivestock:purple_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "purple"},
+    {"item": "dragnlivestock:blue_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "blue"},
+    {"item": "dragnlivestock:brown_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "brown"},
+    {"item": "dragnlivestock:green_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "green"},
+    {"item": "dragnlivestock:red_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "red"},
+    {"item": "dragnlivestock:black_wool_staple", "stage": "raw", "ratio": 1, "operation": "direct", "color": "black"}
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "type": "immersive_wool:dyeing",
+  "ingredient": [
+    {
+      "item": "immersive_wool:white_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:orange_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:magenta_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:light_blue_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:yellow_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:lime_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:pink_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:gray_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:light_gray_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:cyan_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:purple_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:blue_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:brown_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:green_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:red_clean_fleece"
+    },
+    {
+      "item": "immersive_wool:black_clean_fleece"
+    }
+  ],
+  "input_count": 1,
+  "dye": {
+    "tag": "forge:dyes/pink"
+  },
+  "result": {
+    "item": "immersive_wool:pink_clean_fleece",
+    "count": 1
+  },
+  "water_mb_per_unit": 125,
+  "duration_ticks": 120,
+  "units_per_dye": 8,
+  "max_batch_units": 16
+}

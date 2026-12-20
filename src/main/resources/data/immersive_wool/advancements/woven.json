@@ -1,0 +1,26 @@
+{
+  "parent": "immersive_wool:spun",
+  "display": {
+    "icon": {
+      "item": "minecraft:white_wool"
+    },
+    "title": {
+      "translate": "advancements.immersive_wool.woven.title"
+    },
+    "description": {
+      "translate": "advancements.immersive_wool.woven.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "weave": {
+      "trigger": "immersive_wool:milestone",
+      "conditions": {
+        "milestone": "weave"
+      }
+    }
+  }
+}

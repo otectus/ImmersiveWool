@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "immersive_wool_yarn_to_string",
+  "ingredients": [
+    {
+      "item": "immersive_wool:pink_yarn"
+    }
+  ],
+  "result": {
+    "item": "minecraft:string",
+    "count": 1
+  }
+}

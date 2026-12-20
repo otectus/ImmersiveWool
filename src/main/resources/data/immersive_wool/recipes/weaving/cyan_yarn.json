@@ -1,0 +1,17 @@
+{
+  "type": "immersive_wool:weaving",
+  "ingredient": {
+    "item": "immersive_wool:cyan_yarn"
+  },
+  "input_count": 4,
+  "result": {
+    "item": "minecraft:cyan_wool",
+    "count": 1
+  },
+  "tool": {
+    "tag": "immersive_wool:weaving_tools"
+  },
+  "profile": "immersive_wool:default_weaving",
+  "yield_policy": "artisan_wool",
+  "max_batch_units": 16
+}

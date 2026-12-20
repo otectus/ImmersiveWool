@@ -1,0 +1,11 @@
+{
+  "entities": ["#example_wool:woolly_mobs"],
+  "priority": -10,
+  "drops": {
+    "minecraft:white_wool": "white",
+    "minecraft:brown_wool": "brown"
+  },
+  "color_resolver": "drop_item",
+  "result_stage": "raw",
+  "harvest_paths": ["death_loot"]
+}

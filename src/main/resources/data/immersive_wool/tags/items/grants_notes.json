@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#immersive_wool:raw_fleece",
+    "immersive_wool:wash_tub",
+    "immersive_wool:drying_rack",
+    "immersive_wool:spinning_wheel",
+    "immersive_wool:weavers_loom"
+  ]
+}

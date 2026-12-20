@@ -1,0 +1,30 @@
+{
+  "parent": "immersive_wool:woven",
+  "display": {
+    "icon": {
+      "item": "minecraft:white_bed"
+    },
+    "title": {
+      "translate": "advancements.immersive_wool.bed.title"
+    },
+    "description": {
+      "translate": "advancements.immersive_wool.bed.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "bed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:beds"
+          }
+        ]
+      }
+    }
+  }
+}

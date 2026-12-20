@@ -1,0 +1,14 @@
+{
+  "type": "immersive_wool:washing",
+  "ingredient": {
+    "item": "immersive_wool:blue_raw_fleece"
+  },
+  "input_count": 1,
+  "result": {
+    "item": "immersive_wool:blue_wet_fleece",
+    "count": 1
+  },
+  "water_mb_per_unit": 250,
+  "duration_ticks": 160,
+  "max_batch_units": 16
+}

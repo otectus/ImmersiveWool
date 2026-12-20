@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "immersive_wool:white_yarn",
+    "immersive_wool:orange_yarn",
+    "immersive_wool:magenta_yarn",
+    "immersive_wool:light_blue_yarn",
+    "immersive_wool:yellow_yarn",
+    "immersive_wool:lime_yarn",
+    "immersive_wool:pink_yarn",
+    "immersive_wool:gray_yarn",
+    "immersive_wool:light_gray_yarn",
+    "immersive_wool:cyan_yarn",
+    "immersive_wool:purple_yarn",
+    "immersive_wool:blue_yarn",
+    "immersive_wool:brown_yarn",
+    "immersive_wool:green_yarn",
+    "immersive_wool:red_yarn",
+    "immersive_wool:black_yarn"
+  ]
+}

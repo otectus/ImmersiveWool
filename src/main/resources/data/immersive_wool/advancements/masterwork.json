@@ -1,0 +1,26 @@
+{
+  "parent": "immersive_wool:spun",
+  "display": {
+    "icon": {
+      "item": "immersive_wool:yellow_yarn"
+    },
+    "title": {
+      "translate": "advancements.immersive_wool.masterwork.title"
+    },
+    "description": {
+      "translate": "advancements.immersive_wool.masterwork.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "masterwork": {
+      "trigger": "immersive_wool:milestone",
+      "conditions": {
+        "milestone": "masterwork_yarn"
+      }
+    }
+  }
+}

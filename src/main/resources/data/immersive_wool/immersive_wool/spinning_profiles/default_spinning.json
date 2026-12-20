@@ -1,0 +1,13 @@
+{
+  "count_in_ticks": 40,
+  "resume_count_in_ticks": 30,
+  "carding_ticks": 80,
+  "spinning_ticks": 240,
+  "teach_ticks": 20,
+  "band_half_width": 0.16,
+  "falloff": 0.32,
+  "drift_amplitude": 0.12,
+  "drift_waypoint_ticks": 40,
+  "rise_per_tick": 0.02,
+  "fall_per_tick": 0.016
+}
